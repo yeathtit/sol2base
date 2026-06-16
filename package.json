@@ -11,7 +11,7 @@
   "dependencies": {
     "@coinbase/cdp-sdk": "^1.38.1",
     "@coral-xyz/anchor": "^0.31.1",
-    "@rainbow-me/rainbowkit": "^2.2.8",
+    "@rainbow-me/rainbowkit": "^2.2.11",
     "@solana-program/system": "^0.8.0",
     "@solana-program/token": "^0.6.0",
     "@solana/kit": "^3.0.3",
